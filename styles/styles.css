@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.text-card-foreground {
+    color: hsl(20, 14.3%, 4.1%);
+}
+
+@layer components{
+    .section { 
+        @apply mb-6;
+    }
+    .section-title {
+        @apply rounded-lg bg-white border border-gray-200 shadow-sm text-card-foreground;
+    }
+    .cards-grid {
+        @apply grid gap-6 mb-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-4;
+    }
+    .cards-grid-2 {
+        @apply grid gap-6 mb-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-4;
+    }
+    .cards-grid-3 {
+        @apply grid gap-6 mb-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-5;
+    }
+    .cards-grid-4 {
+        @apply grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-5;
+    }
+    .card-grid-5 {
+        @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+    }
+
+    .card {
+        @apply rounded-lg bg-white border border-gray-200 shadow-sm text-card-foreground;
+    }
+    .card-body {
+        @apply p-6;
+    }
+    .card-header {
+        @apply flex justify-between items-start mb-4;
+    }
+    .card-icon {
+        @apply w-5 h-5 text-gray-400;
+    }
+
+    .stat-title {
+        @apply text-sm text-gray-600 mb-2;
+    }
+    .stat-value {
+        @apply text-3xl font-bold text-gray-900;
+    }
+}

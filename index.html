@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/style.css" rel="stylesheet">
+    <title>dashboard-fe</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    
+    <main class="flex-1 overflow-auto pt-16">
+        <div class="p-6">
+            <!-- section 1 -->
+            <div class="section">
+              <h2 class="section-title text-kpn-red">Plot</h2>
+
+              <div class="cards-grid">
+                  <!-- card 1 -->
+                  <div class="card text-card-foreground">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-5 h-5">
+                                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                                  <circle cx="12" cy="10" r="3"></circle>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total plot mapped with polygon</p>
+                          <p class="stat-value" data-testid="text-total-plots">600</p>
+                      </div>
+                  </div>
+                  <!-- card 2 -->
+                  <div class="card text-card-foreground">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big w-5 h-5">
+                                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                                      <path d="m9 11 3 3L22 4"></path>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total Compliant Plot</p>
+                          <p class="stat-value" data-testid="text-compliant-plots">600</p>
+                      </div>
+                  </div>
+                  <!-- card 3 -->
+                  <div class="card cursor-pointer hover:bg-gray-50 transition-colors">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-5 h-5">
+                                      <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+                                      <path d="M12 9v4"></path>
+                                      <path d="M12 17h.01"></path>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total high risk plot</p>
+                          <p class="stat-value" data-testid="text-high-risk-plots">0</p>
+                          <span class="text-xs text-blue-600 font-medium">Details</span>
+                      </div>
+                  </div>
+                  <!-- card 4 -->
+                  <div class="card cursor-pointer hover:bg-gray-50 transition-colors">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock w-5 h-5">
+                                      <circle cx="12" cy="12" r="10"></circle>
+                                      <polyline points="12 6 12 12 16 14"></polyline>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total medium risk plot</p>
+                          <p class="stat-value" data-testid="text-medium-risk-plots">0</p>
+                          <span class="text-xs text-blue-600 font-medium">Details</span>
+                      </div>
+                  </div>
+                  <!-- card 5 -->
+                  <div class="card cursor-pointer hover:bg-gray-50 transition-colors">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-5 h-5">
+                                      <circle cx="12" cy="12" r="10"></circle>
+                                      <path d="m15 9-6 6"></path>
+                                      <path d="m9 9 6 6"></path>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Deforested plot (after 31 Dec 2020)</p>
+                          <p class="stat-value" data-testid="text-deforested-plots">0</p>
+                          <span class="text-xs text-blue-600 font-medium">Details</span>
+                      </div>
+                  </div>
+                  <!-- card 6 -->
+                  <div class="card cursor-pointer hover:bg-gray-50 transition-colors">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x w-5 h-5">
+                                      <circle cx="12" cy="12" r="10"></circle>
+                                      <path d="m15 9-6 6"></path>
+                                      <path d="m9 9 6 6"></path>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Plots in no permitted area for farming</p>
+                          <p class="stat-value" data-testid="text-no-permit">0</p>
+                          <span class="text-xs text-blue-600 font-medium">Details</span>
+                      </div>
+                  </div>
+                  <!-- card 7 -->
+                  <div class="card text-card-foreground">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-5 h-5">
+                                      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                                      <circle cx="12" cy="10" r="3"></circle>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total polygon area (Ha)</p>
+                          <p class="stat-value" data-testid="text-total-area">
+                              600.00
+                              ha
+                          </p>
+                      </div>
+                  </div>
+                  <!-- card 8 -->
+                  <div class="card text-card-foreground">
+                      <div class="card-body">
+                          <div class="card-header">
+                              <div class="text-gray-400">
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big w-5 h-5">
+                                      <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                                      <path d="m9 11 3 3L22 4"></path>
+                                  </svg>
+                              </div>
+                          </div>
+                          <p class="stat-title">Total polygon area (Ha) for low risk plot</p>
+                          <p class="stat-value" data-testid="text-low-risk-area">600.00</p>
+                      </div>
+                  </div>
+              </div>
+            </div>
+            <!-- section 2 -->
+            <div class="section">
+                <h2 class="section-title text-kpn-red">Supply Chain</h2>
+                
+                <div class="cards-grid-2">
+                    <!-- card 1 -->
+                    <div class="card text-card-foreground">
+                        <div class="card-body">
+                            <p class="stat-title">Total Suppliers</p>
+                            <p class="stat-value" data-testid="text-total-suppliers">5</p>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Chain Links</p>
+                                <p class="stat-value" data-testid="text-chain-links">0</p>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Total Shipments</p>
+                                <p class="stat-value" data-testid="text-total-shipments">0</p>
+                            </div>
+                        </div>
+                        <!-- card 4 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Verified Suppliers</p>
+                                <p class="text-green-600 stat-value" data-testid="text-verified-suppliers">4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- section 3 -->
+                <div class="section">
+                    <h2 class="section-title text-kpn-red">Due Diligence Statements</h2>
+
+                    <div class="cards-grid-3">
+                        <!-- card 1 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Total Reports</p>
+                                <p class="stat-value" data-testid="text-total-reports">10</p>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Draft</p>
+                                <p class="text-gray-500 stat-value" data-testid="text-draft-reports">1</p>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Generated</p>
+                                <p class="text-blue-600 stat-value" data-testid="text-generated-reports">5</p>
+                            </div>
+                        </div>
+                        <!-- card 4 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Downloaded</p>
+                                <p class="text-yellow-600 stat-value" data-testid="text-downloaded-reports">0</p>
+                            </div>
+                        </div>
+                        <!-- card 5 -->
+                        <div class="card text-card-foreground">
+                            <div class="card-body">
+                                <p class="stat-title">Submitted</p>
+                                <p class="text-green-600 stat-value" data-testid="text-submitted-reports">4</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- section 4 -->
+                <div class="section">
+                    <h2 class="section-title text-kpn-red">Quick Actions</h2>
+
+                    <div class="cards-grid-4">
+                        <a href="/data-collection" class="block" data-testid="link-data-collection">
+                            <div class="card hover:border-green-500 hover:shadow-md transition-all cursor-pointer">
+                                <div class="card-body text-center">
+                                    <div class="flex justify-center mb-3">
+                                        <div class="p-3 bg-green-100 rounded-full">
+                                            <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm font-semibold text-gray-900">Data Collection</p>
+                                    <p class="text-xs text-gray-500 mt-1">Collect supplier data</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="/deforestation-monitoring" class="block" data-testid="link-spatial-analysis">
+                            <div class="card hover:border-blue-500 hover:shadow-sm transition-all cursor-pointer">
+                                <div class="card-body text-center">
+                                    <div class="flex justify-center mb-3">
+                                        <div class="p-3 bg-blue-100 rounded-full">
+                                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm font-semibold text-gray-900">Spatial Analysis</p>
+                                    <p class="text-xs text-gray-500 mt-1">Monitor deforestation</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="/legality-assesmenet" class="block" data-testid="link-legality">
+                            <div class="card hover:border-yellow-500 hover:shadow-sm transition-all cursor-pointer">
+                                <div class="card-body text-center">
+                                    <div class="flex justify-center mb-3">
+                                        <div class="p-3 bg-yellow-100 rounded-full">
+                                            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm font-semibold text-gray-900">Legality Assesment</p>
+                                    <p class="text-xs text-gray-500 mt-1">Verify compliance</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="/due-dillegence-report" class="block" data-testid="link-dds-reports">
+                            <div class="card hover:border-purple-500 hover:shadow-md transition-all cursor-pointer">
+                                <div class="card-body text-center">
+                                    <div class="flex justify-center mb-3">
+                                        <div class="p-3 bg-purple-100 rounded-full">
+                                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm font-semibold text-gray-900">DDS Reports</p>
+                                    <p class="text-xs text-gray-500 mt-1">Generate reports</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="/unified-supply-chain" class="block" data-testid="link-supply-chain">
+                            <div class="card hover:border-indigo-500 hover:shadow-md transition-all cursor-pointer">
+                                <div class="card-body text-center">
+                                    <div class="flex justify-center mb-3">
+                                        <div class="p-3 bg-indigo-100 rounded-full">
+                                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm font-semibold text-gray-900">Supply Chain</p>
+                                    <p class="text-xs text-gray-500 mt-1">Manage workflow</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- section 5 -->
+                 <div class="section">
+                    <h2 class="section-title text-kpn-red">Supply Chain Health</h2>
+
+                    <div class="card-grid-5">
+                        <div class="card text-card-foreground">
+                            <div class="flex flex-col space-y-1.5 p-6">
+                                <div class="tracking-tight text-lg font-semibold">Suppliers by Tier</div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <div class="space-y-4">
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 1</span>
+                                        <span class="text-sm font-semibold text-gray-900" data-testid="text-tier1-count">5</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-green-600 h-2.5 rounded-full w-full" style="width: 100%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 2</span>
+                                        <span class="text-sm font-semibold text-gray-900" data-testid="text-tier2-count">0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-blue-600 h-2.5 rounded-full" style="width: 0%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 3</span>
+                                        <span class="text-sm font-semibold text-gray-900" data-testid="text-tier3-count">0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-purple-600 h-2.5 rounded-full" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card text-card-foreground">
+                            <div class="flex flex-col space-y-1.5 p-6">
+                                <div class="tracking-tight text-lg font-semibold">Compliance by Tier</div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <div class="space-y-4">
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 1 Compliance</span>
+                                        <span class="text-sm font-semibold text-green-600" data-testid="text-tier1-compliant">4 / 5</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-green-600 h-2.5 rounded-full w-full" style="width: 80%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 2 Compliance</span>
+                                        <span class="text-sm font-semibold text-green-600" data-testid="text-tier2-compliant">0 / 5</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-blue-600 h-2.5 rounded-full" style="width: 0%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Tier 3 Compliance</span>
+                                        <span class="text-sm font-semibold text-green-600" data-testid="text-tier3-compliant">0 / 5</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-purple-600 h-2.5 rounded-full" style="width: 0%;"></div>
+                                    </div>
+                                    <div class="pt-2 border-t border-gray-200">
+                                        <div class="flex justify-between">
+                                            <span class="text-sm font-semibold text-gray-900">Overall Compliance Rate</span>
+                                            <span class="text-sm font-bold text-green-600" data-testid="text-overall-compliance">
+                                                80.0
+                                                %
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card text-card-foreground">
+                            <div class="flex flex-col space-y-1.5 p-6">
+                                <div class="tracking-tight text-lg font-semibold">Linkage Completion</div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <div class="space-y-4">
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Linked Suppliers</span>
+                                        <span class="text-sm font-semibold text-green-600" data-testid="text-linked-suppliers">0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-green-600 h-2.5 rounded-full w-full" style="width: 0%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Unlinked Suppliers</span>
+                                        <span class="text-sm font-semibold text-red-600" data-testid="text-unliked-suppliers">0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-red-600 h-2.5 rounded-full" style="width: 0%;"></div>
+                                    </div>
+
+                                    <div class="flex justify-between mb-2">
+                                        <span class="text-sm text-gray-600">Total Chain Links</span>
+                                        <span class="text-sm font-semibold text-blue-600" data-testid="text-total-links">0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                        <div class="bg-blue-600 h-2.5 rounded-full" style="width: 100%;"></div>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-sm font-semibold text-gray-900">Linkage Completion Rate</span>
+                                        <span class="text-sm font-bold text-green-600" data-testid="text-linkage-rate">0 %</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- section 6 -->
+                <div class="section-grid">
+                    <div class="card-grid-6 border-neutral-border bg-card text-card-foreground" data-testid="risk-split-card text-card-foreground">
+                        <div class="flex flex-col space-y-1.5 p-6">
+                            <div class="tracking-tight text-lg font-semibold">Risk Distribution</div>
+                            <div class="p-6 pt-0" data-testid="risk-split-chart">
+                                <h3 class="text-sm font-medium text-gray-700 mb-3"></h3>
+
+                                <div class="canva-card text-card-foreground">
+                                    <canvas width="200" height="200" class="w-50 h-50" data-testid="risk-split-chart-canvas"></canvas>
+                                </div>
+                                <div class="legend-card text-card-foreground" data-testid="risk-split-chart-legend">
+                                    <div class="legend-card-items" data-testid="risk-split-chart-legend-low-risk" >
+                                        <div class="legend-icon" style="background-color: rgb(5, 150, 105);"></div>
+                                        <span class="text-gray-600">Low Risk: 1 (100.00%)</span>
+                                    </div>
+                                    <div class="legend-card-items" data-testid="risk-split-chart-legend-medium-risk" >
+                                        <div class="legend-icon" style="background-color: rgb(217, 119, 6);"></div>
+                                        <span class="text-gray-600">Medium Risk: 0 (0.00%)</span>
+                                    </div>
+                                    <div class="legend-card-items" data-testid="risk-split-chart-legend-high-risk" >
+                                        <div class="legend-icon" style="background-color: rgb(220, 38, 38);"></div>
+                                        <span class="text-gray-600">High Risk: 0 (0.00%)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-grid-6 border-neutral-border bg-card text-card-foreground" data-testid="legality-split-card text-card-foreground">
+                        <div class="flex flex-col space-y-1.5 p-6">
+                            <div class="tracking-tight text-lg font-semibold">Legality Status</div>
+                            <div class="p-6 pt-0" data-testid="legality-split-chart">
+                                <h3 class="text-sm font-medium text-gray-700 mb-3"></h3>
+
+                                <div class="canva-card text-card-foreground">
+                                    <canvas width="200" height="200" class="w-50 h-50" data-testid="legality-split-chart-canvas"></canvas>
+                                </div>
+                                <div class="legend-card text-card-foreground" data-testid="legality-split-chart-legend">
+                                    <div class="legend-card-items" data-testid="legality-split-chart-legend-compliant" >
+                                        <div class="legend-icon" style="background-color: rgb(5, 150, 105);"></div>
+                                        <span class="text-gray-600">Compliant: 1 (100.00%)</span>
+                                    </div>
+                                    <div class="legend-card-items" data-testid="legality-split-chart-legend-under-review">
+                                        <div class="legend-icon" style="background-color: rgb(217, 119, 6);"></div>
+                                        <span class="text-gray-600">Under Review: 0 (0.00%)</span>
+                                    </div>
+                                    <div class="legend-card-items" data-testid="legality-split-chart-legend-non-compliant">
+                                        <div class="legend-icon" style="background-color: rgb(220, 38, 38);"></div>
+                                        <span class="text-gray-600">Non-Compliant: 0 (0.00%)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-lg border bg-card text-card-foreground shadow-sm" data-testid="alerts-widget">
+                        <div class="flex flex-col space-y-1.5 p-6 pb-3">
+                            <div class="flex items-center justify-between">
+                                <div class="font-semibold tracking-tight flex items-center gap-2 text-lg">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert h-5 w-5 text-orange-500">
+                                        <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+                                        <path d="M12 9v4"></path>
+                                        <path d="M12 17h.01"></path>
+                                    </svg>
+                                    Recent Alerts
+                                </div>
+                                <button class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-9 rounded-md px-3 gap-2" data-testid="button-open-spatial-analysis"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin h-4 w-4">
+                                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                                  <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Open Spatial Analysis
+                              </button>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0">
+                            <div class="text-center py-8" data-testid="no-alerts-message">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert h-12 w-12 text-green-500 mx-auto mb-3">
+                                    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+                                    <path d="M12 9v4"></path><path d="M12 17h.01"></path>
+                                </svg>
+                                <p class="text-sm text-gray-600">No active alerts</p>
+                                <p class="text-xs text-gray-500 mt-1">All plots are within acceptable risk parameters</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- section 7 -->
+                <div class="section-2">
+                    <div class="card-grid-6 border-neutral-border bg-card text-card-foreground" data-testid="compliance-trend-card text-card-foreground">
+                        <div class="flex flex-col space-y-1.5 p-6">
+                            <div class="tracking-tight text-lg font-semibold items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up w-5 h-5 mr-2">
+                                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                                    <polyline points="16 7 22 7 22 13"></polyline>
+                                </svg>
+                                Compliance Trend Over Time
+                            </div>
+                        </div>
+                        <div class="graph-body">
+                            <div class="graph-icon" data-testid="compliance-trend-chart">
+                                <!--fix infinite chartjs infinite recursion -->
+                                <div> 
+                                    <canvas width="600" height="300" class="w-full h-64 border border-gray-200 rounded" data-testid="compliance-trend-chart-canvas"></canvas>
+                                </div>
+                                <div class="graph-legend-body" data-testid="compliance-trend-chart-summary">
+                                    <div class="text-center">
+                                        <div class="font-semibold text-green-600">75.1%</div>
+                                        <div class="text-gray-600">Current Rate</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="font-semibold text-blue-600">77.00%</div>
+                                        <div class="text-gray-600">12-Month Average</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="font-semibold text-gray-700">-6.7%</div>
+                                        <div class="text-gray-600">Month-on-Month</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- section 8 -->
+                 <div class="section-2">
+                    <div class="card-grid-7 bg-card text-card-foreground" data-testid="supplier-compliance-table">
+                        <div class="table-title">
+                            <div class="table-title-text">Supplier Compliance Overview</div>
+                        </div>
+                        <div class="table-body">
+                            <div class="table-body-2">
+                                <table class="table-header" data-testid="supplier-table">
+                                    <thead>
+                                      <tr class="border-b border-gray-200">
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-supplierName">
+                                            Supplier Name
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ml-1 h-3 w-3">
+                                              <path d="m6 9 6 6 6-6"></path>
+                                            </svg>
+                                          </button>
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-totalPlots">Total Plots</button>
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-compliantPlots">Compliant</button>
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-totalArea">Area (ha)</button>                                        
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-complianceRate">Compliance %</button>                                        
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-riskStatus">Risk Status</button>
+                                        </th>
+                                        <th class="text-left py-3 px-2">
+                                          <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:text-accent-foreground rounded-md h-8 px-2 font-medium text-gray-700 hover:bg-gray-50" data-testid="sort-button-legalityStatus">Legality Status</button>                                        
+                                        </th>
+                                        <th class="text-center py-3 px-2">Actions</th>
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      <tr class="border-b border-gray-100 hover:bg-gray-50" data-testid="supplier-row-indonesia">
+                                        <td class="py-3 px-2 font-medium text-gray-900">Indonesia</td>
+                                        <td class="py-3 px-2 text-right">1</td>
+                                        <td class="py-3 px-2 text-right">1</td>
+                                        <td class="py-3 px-2 text-right">587.0</td>
+                                        <td class="py-3 px-2 text-right">
+                                          <span class="inline-flex px-2 py-1 text-xs font-medium rounded bg-green-100 text-green-800">100.0%</span>
+                                        </td>
+                                        <td class="py-3 px-2 text-center">
+                                          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-green-100 text-green-800 border-green-200" data-testid="risk-badge-indonesia">LOW</div>
+                                        </td>
+                                        <td class="py-3 px-2 text-center">
+                                          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-green-100 text-green-800 border-green-200" data-testid="legality-badge-indonesia">COMPLIANT</div>
+                                        </td>
+                                        <td class="py-3 px-2 text-center">
+                                          <button class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 rounded-md px-3 gap-1" data-testid="view-details-indonesia">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link h-3 w-3">
+                                              <path d="M15 3h6v6"></path>
+                                              <path d="M10 14 21 3"></path>
+                                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                            </svg>
+                                            View Details
+                                          </button>
+                                        </td>
+                                      </tr>
+                                  </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </main>
+    
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@reference "tailwindcss";
+
+.text-card-foreground {
+    color: hsl(20, 14.3%, 4.1%);
+}
+
+.text-kpn-red {
+    color: hsl(0, 85%, 50%)
+}
+.bg-card {
+    background-color: hsl(0, 0%, 100%)
+}
+.border-neutral-border {
+    border-color: hsl(0, 0%, 88%)
+}
+.ring-offset-background {
+    --tw-ring-offset-color: hsl(0, 0, 98%)
+}
+.border-input {
+    border-color: hsl(0, 0%, 96%)
+}
+.bg-background {
+    background-color: hsl(0, 0%, 98%)
+}
+
+
+@layer components {
+  .section { 
+      @apply mb-6;
+  }
+  .section-grid {
+      @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+  }
+  .section-2 {
+      @apply mb-8;
+  }
+  .section-title {
+      @apply text-lg font-semibold mb-6 border-l-4 pl-3;
+  }
+  .cards-grid {
+      @apply grid gap-6 mb-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-4;
+  }
+  .cards-grid-2 {
+      @apply grid gap-6 mb-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-4;
+  }
+  .cards-grid-3 {
+      @apply grid gap-6 mb-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-5;
+  }
+  .cards-grid-4 {
+      @apply grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-5;
+  }
+  .card-grid-5 {
+      @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+  }
+  .card-grid-6 {
+      @apply rounded-lg border shadow-sm;
+  }
+  .card-grid-7 {
+      @apply rounded-lg border shadow-sm;
+  }
+
+  .card {
+      @apply rounded-lg bg-white border border-gray-200 shadow-sm;
+  }
+  .card-body {
+      @apply p-6;
+  }
+  .card-header {
+      @apply flex justify-between items-start mb-4;
+  }
+  .card-icon {
+      @apply w-5 h-5 text-gray-400;
+  }
+
+  .stat-title {
+      @apply text-sm text-gray-600 mb-2;
+  }
+  .stat-value {
+      @apply text-3xl font-bold text-gray-900;
+  }
+
+  /* below supply chain health */
+  .canva-card {
+      @apply relative;
+  }
+  .legend-card {
+      @apply mt-4 space-y-2;
+  }
+  .legend-card-items {
+      @apply flex items-center space-x-2 text-sm;
+  }
+  .legend-icon {
+      @apply w-3 h-3 rounded-full;
+  }
+
+  /* button */
+  .button-1 {
+      @apply inline-flex items-center justify-center whitespace-nowrap text-sm font-medium
+      transition-colors focus-visible:ring-offset-2 
+      disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 
+      [&_svg]:shrink-0 border h-9 rounded-md px-3 gap-2;
+  }
+
+  /* graph */
+  .graph-body {
+      @apply p-6 pt-0;
+  }
+  .graph-icon {
+      @apply flex flex-col w-full;
+  }
+  .graph-legend-body {
+      @apply mt-4 grid grid-cols-3 gap-4 text-sm;
+  }
+
+  /* table */
+  .table-title {
+      @apply flex flex-col space-y-1.5 p-6;
+  }
+  .table-title-text {
+      @apply text-2xl font-semibold leading-none tracking-tight;
+  }
+  .table-body {
+      @apply p-6 pt-0;
+  }
+  .table-body-2 {
+      @apply overflow-x-auto;
+  }
+  .table-header {
+      @apply w-full text-sm;
+  }
+  .table-column {
+      @apply border-b border-gray-200;
+  }
+  .table-column-content {
+      @apply py-3 px-2;
+  }
+}
